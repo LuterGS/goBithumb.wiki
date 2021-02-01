@@ -16,12 +16,17 @@ func main(){
 #### 이후, 예제와 같은 방식으로 사용하시면 됩니다.
 
 ```go
-...
     ticker, reqTime, err := BithumbClient.GetTicker(b.BTC, b.KRW)
     if err != nil{
         panic(err)
     }
 ```
+
+### 1. 패키지 내에서 오류를 막기 위해, 패키지 내에 지정된 변수를 입출력으로 사용합니다. 
+#### 상수에 대한 설명으로 [여기](https://github.com/LuterGS/goBithumb/wiki/상수) 를 참고해주세요.
+### 2. Public API 사용법은 [여기](https://github.com/LuterGS/goBithumb/wiki/Public-API-사용하기) 를 참고해주세요.
+### 3. Private API 사용법은 [여기](https://github.com/LuterGS/goBithumb/wiki/Private-API-사용하기) 를 참고해주세요.
+
 
 
 
