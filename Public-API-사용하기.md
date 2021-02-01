@@ -11,7 +11,7 @@ Public API
 ### [4. GetTransactionHistory](#4-gettransactionhistory) - 빗썸의 현재 코인에 대한 체결완료 리스트 구하기
 ### [5. GetAssetsStatus](#5-getassetsstatus) - 빗썸의 현재 코인에 대한 입출금 가능 정보 구하기
 ### [6. GetBTCI](#6-getbtci) - 빗썸 지수 정보 구하기
-### [1. GetCandleStick](#7-getcandlestick) - 코인의 봉 데이터 구하기
+### [7. GetCandleStick](#7-getcandlestick) - 코인의 봉 데이터 구하기
 ***
 ***
 
