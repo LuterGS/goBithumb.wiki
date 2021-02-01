@@ -1,1 +1,1 @@
-Test
+해당 패키지에 대한 Issue 및 Pull requests는 언제든지 환영입니다!
